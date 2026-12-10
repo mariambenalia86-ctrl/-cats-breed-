@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+*.log
+train/
+val/
+/cat_breed_model.pth
+/yolov8n.pt
+/class_names.txt
