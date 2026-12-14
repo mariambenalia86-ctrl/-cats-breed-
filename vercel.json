@@ -5,7 +5,7 @@
       "framework": "fastapi"
     },
     "whisker-breed-spotter": {
-      "root": "whisker-breed-spotter",
+      "root": "whisker-breed-spotter/whisker-breed-spotter",
       "framework": "tanstack-start-lovable"
     }
   },
