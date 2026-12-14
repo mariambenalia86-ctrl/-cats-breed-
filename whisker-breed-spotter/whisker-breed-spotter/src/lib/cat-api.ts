@@ -1,7 +1,7 @@
 export const ACCEPTED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"] as const;
 export const MAX_IMAGE_SIZE = 10 * 1024 * 1024;
 
-const DEFAULT_API_URL = "http://localhost:8000";
+const DEFAULT_API_URL = "https://cats-breed.onrender.com/";
 const API_BASE_URL = (import.meta.env["VITE_CAT_API_URL"] || DEFAULT_API_URL).replace(/\/+$/, "");
 
 export interface CatPrediction {
