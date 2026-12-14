@@ -1,0 +1,18 @@
+{
+  "services": {
+    "backend": {
+      "root": "backend",
+      "framework": "fastapi"
+    },
+    "whisker-breed-spotter": {
+      "root": "whisker-breed-spotter",
+      "framework": "tanstack-start-lovable"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": { "service": "backend" }
+    }
+  ]
+}
